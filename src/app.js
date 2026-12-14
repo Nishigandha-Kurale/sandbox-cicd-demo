@@ -4,3 +4,4 @@ function greet(name) {
 }
 
 module.exports = { greet };
+const unusedVar = 42;
